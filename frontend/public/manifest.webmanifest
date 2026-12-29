@@ -1,0 +1,17 @@
+{
+  "name": "YT Shorts Autopilot",
+  "short_name": "Shorts Autopilot",
+  "description": "Zero-code automated YouTube Shorts studio with Kaggle GPU, Hinglish captions, Drive backup & auto upload.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

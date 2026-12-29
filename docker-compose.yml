@@ -1,0 +1,15 @@
+services:
+  autopilot:
+    build: .
+    container_name: yt-shorts-autopilot
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - autopilot_data:/data
+    environment:
+      - DATA_DIR=/data
+      # All accounts/API keys are connected INSIDE the app UI — no .env needed!
+
+volumes:
+  autopilot_data:

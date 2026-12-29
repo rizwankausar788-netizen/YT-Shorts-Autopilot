@@ -1,0 +1,39 @@
+# Secrets & runtime data (NEVER commit!)
+.env
+.env.*
+data/
+*.db
+*.db-wal
+*.db-shm
+.master.key
+kaggle.json
+client_secret*.json
+token*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+npm-debug.log*
+
+# Temp / OS
+.DS_Store
+Thumbs.db
+tmp/
+*.tmp
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.log
