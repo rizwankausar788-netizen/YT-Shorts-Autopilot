@@ -10,14 +10,13 @@ Ek single web app jo aapke poore **YouTube Shorts channel** ko automate karta ha
 
 ## 1. Direct Download (Ek App Ki Tarah)
 
-### Option A: Pre-Built ZIP Download (Sabse Aasan — Node.js Ki Zaroorat Nahi!)
-1. **[Latest Release Download Page](https://github.com/rizwankausar788-netizen/YT-Shorts-Autopilot/releases/latest)** kholein.
-2. **`YT-Shorts-Autopilot-v1.0.0.zip`** par click karke download karein aur Extract/Unzip karein.
-3. Apne computer ke hisaab se double-click karein:
-   - **Windows:** `Start-App.bat` *(Python 3.11+ hona chahiye; browser apne aap khul jaayega)*
+### Option A: Direct App Download (ZIP — Sabse Aasan!)
+1. **[Direct ZIP Download (v1.0.0)](https://github.com/rizwankausar788-netizen/YT-Shorts-Autopilot/archive/refs/tags/v1.0.0.zip)** par click karein (ya **[Releases Page](https://github.com/rizwankausar788-netizen/YT-Shorts-Autopilot/releases/latest)** se `Source code (zip)` download karein) aur Extract/Unzip karein.
+2. Apne computer ke hisaab se double-click karein:
+   - **Windows:** `Start-App.bat` *(Python 3.11+ & Node.js 18+ chahiye — pehli baar frontend build karke browser apne aap khol dega)*
    - **Mac:** `Start-App.command` *(pehli baar terminal se `chmod +x Start-App.command start.sh` chala sakte hain)*
    - **Linux:** `./start.sh`
-4. Browser me apne aap khul jaayega: `http://localhost:8000`
+3. Browser me apne aap khul jaayega: `http://localhost:8000`
 
 ### Option B: Docker Ke Saath (1 Command)
 ```bash
